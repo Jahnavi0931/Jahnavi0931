@@ -9,7 +9,7 @@
 ## 🛠️ Skills
 - Python
 - C
-- Git & GitHub (Learning)
+- Git & GitHub
 - HTML & CSS (Learning)
 
 ## 🎯 Goals
