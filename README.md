@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jahnavi Sankari 👋
 
-<!--
-**Jahnavi0931/Jahnavi0931** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student
+💻 Aspiring Software Engineer
+🤖 Interested in Artificial Intelligence & Machine Learning
+🐍 Currently learning Python, Data Structures, and Web Development
+🌱 Always learning and building new projects
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Python
+- C
+- Git & GitHub (Learning)
+- HTML & CSS (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- Build real-world software projects
+- Strengthen problem-solving skills
+- Contribute to open-source projects
+- Become a Software Engineer
+
+## 📫 Connect with me
+- GitHub: https://github.com/Jahnavi0931
